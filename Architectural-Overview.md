@@ -1,6 +1,6 @@
 The base architecture is inspired by Flux and other reactive web frameworks. The key feature is a unidirectional cyclic event flow. As opposed to the classical model-view-controller pattern, the event flow is always clear, will not form feedback loops and should be a lot easier to test.
 
-![Architecture](./Architecture.png)
+![Architecture](images/Architecture.png)
 
 ## S(protty)Model
 The diagram is stored in a model called `SModel`. All elements inherit from `SModelElement`. An `SModelElement` has a unique string ID and a type to look up its `View`. The model elements are organized in a tree, induced by the properties `parent` and `children`. The root of is always an instance of `SModelRoot`, which holds an index of the model to allow fast lookup of elements by ID.
