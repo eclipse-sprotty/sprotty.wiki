@@ -23,9 +23,9 @@ The _CTRL_ key in the following is the _CMD_ key on Mac.
 
 ## Keys
 
-* CTRL-A: select all
-* CTRL-C: center selection, or if nothing is selected center the entire diagram
-* CTRL-E: export diagram to SVG
-* CTRL-F: zoom selection to fill the entire canvas, or if nothing is selected zoom the entire diagram
+* CTRL-SHIFT-A: select all
+* CTRL-SHIFT-C: center selection, or if nothing is selected center the entire diagram
+* CTRL-SHIFT-E: export diagram to SVG
+* CTRL-SHIFT-F: zoom selection to fill the entire canvas, or if nothing is selected zoom the entire diagram
 * CTRL-Z: undo
 * CTRL-SHIFT-Z: redo
