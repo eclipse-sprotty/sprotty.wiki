@@ -1,6 +1,7 @@
 To build and run the examples, type 
 
 ```bash
+yarn
 yarn examples:build
 yarn examples:run
 ```
