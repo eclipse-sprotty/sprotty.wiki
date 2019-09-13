@@ -56,7 +56,7 @@ The `Viewer` uses the `ViewRegistry`to look up the `View` for a graph model elem
 `VNodeDecorators` are applied by the `Viewer` to the `View` elements, e.g. in order to register event listeners and animations.
 
 ### Mouse/Key Tool
-Sprotty collects events from the DOM centrally in the `MouseTool` or `KeyTool`. These decorators dispatch the events to their registered `Listeners`, which usually belong to some `Feature`. `Listeners` are registered using dependency injection.
+Sprotty collects events from the DOM centrally in the `MouseTool` or `KeyTool`. These postprocessors dispatch the events to their registered `Listeners`, which usually belong to some `Feature`. `Listeners` are registered using dependency injection.
 
 ## Features
 A `Feature` usually stands for some sort of interaction of the user with the diagram. It typically consists of 

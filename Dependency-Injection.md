@@ -21,7 +21,7 @@ Notes:
 ## Multi-bindings
 Sometimes there is more than one implementation bound to a specific interface. This is when we use multi-bindings. Here is an example for the `VNodeDecorators`.
 ```
-@multiInject(TYPES.VNodeDecorator)@optional() protected decorators: VNodeDecorator[]
+@multiInject(TYPES.VNodePostprocessor)@optional() protected postprocessors: VNodePostprocessor[]
 ```
 Notes:
 - `@optional` avoids a runtime error when nothing is bound to the symbol.
