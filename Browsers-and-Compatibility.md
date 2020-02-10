@@ -32,6 +32,8 @@ Compilation:
 
 Workarounds in Code:
 - all from MS Edge
+- use `window.pageXOffset` instead of `window.scrollX` to recieve the top-scroll x value (the latter is not supported)
+- use `window.pageYOffset` instead of `window.scrollY` to recieve the top-scroll y value (the latter is not supported)
 
 Polyfills:
 - `core-js` to shim ES6 features
