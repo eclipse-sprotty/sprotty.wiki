@@ -1,10 +1,8 @@
-To build and run the examples, type 
+To build and run the examples, run the following commands at the root of the repository: 
 
 ```bash
 yarn
-yarn examples:build
-yarn examples:run
+yarn --cwd examples start
 ```
 
-This will start a local webserver on port 8080. 
-Point your browser to `localhost:8080` to look play with the examples.
+This will start a local web server on port 8080. Point your browser to `localhost:8080` to play with the examples.
