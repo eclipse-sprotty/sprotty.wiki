@@ -1,4 +1,8 @@
-Welcome to the sprotty wiki! We recommend to read the following pages to learn how to use this diagramming framework.
+**NOTE: This Wiki is no longer maintained. Documentation is now available at [sprotty.org](https://sprotty.org/)** (source: [eclipse-sprotty/sprotty-website](https://github.com/eclipse-sprotty/sprotty-website)).
+
+-----
+
+Welcome to the Sprotty Wiki! We recommend to read the following pages to learn how to use this diagramming framework.
 
  * [Using sprotty](./Using-sprotty) &ndash; documentation from a user's perspective
  * [Getting started](./Getting-Started) &ndash; the basic steps to create a graphical view
